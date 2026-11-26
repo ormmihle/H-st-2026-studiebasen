@@ -22,7 +22,7 @@ De to metodene emnet lærer bort, er **risikovurdering** og **grafteori**. Et po
 
 ## Hvorfor bryr vi oss? Hendelser som viser sårbarheten
 
-### Ekstremværet Hans (2023)
+### Ekstremværet Hans (2023) {#ekstremvaeret-hans-2023}
 
 Uvær ødelegger teknisk utstyr på mange måter: fiberkabler ryker når masser forskyves i ras, vann gir kortslutning i strømforsyningen, og master og installasjoner over bakken rammes av løse gjenstander eller blåser over ende. Alt dette planlegges det for, men å dimensjonere for de aller mest ekstreme tilfellene blir for dyrt. Bortfall av kommunikasjon har store samfunnskonsekvenser i tillegg til de direkte skadene. Mobiloperatørene har derfor krav om reservestrøm når strømforsyningen faller ut.
 
