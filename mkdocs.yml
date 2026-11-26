@@ -1,5 +1,6 @@
 site_name: Studiebasen
 site_description: Mine notater, forelesninger og eksamensforberedelser samlet på ett sted
+site_url: https://ormmihle.github.io/H-st-2026-studiebasen/
 use_directory_urls: false   # gjør at siden også fungerer når du åpner HTML-filene direkte
 
 theme:
