@@ -15,7 +15,7 @@ Emnet har fem byggesteiner:
 | Komplekse IKT-systemer | Hva er systemet, og hvordan henger det sammen med annen kritisk infrastruktur? |
 | Taksonomi | Hvilke ord bruker vi, så vi forstår hverandre? ([Del II](del-2-taksonomi.md)) |
 | Trusler | Hva kan få systemet til ikke å virke som tenkt, eller ikke i det hele tatt? ([Del III](del-3-trusler.md)) |
-| Tiltak | Hva kan vi gjøre med det: forberede, reagere, lære? ([Del V](del-5-risikostyring.md)) |
+| Tiltak | Hva kan vi gjøre med det: forberede, reagere, lære? ([Del IV](del-4-mottiltak.md), [Del V](del-5-risikostyring.md) og [Del VI](del-6-grafteori.md)) |
 | Domenespesifikke utfordringer | Hva er spesielt i maritim sektor, luftfart, energi …? ([Gjesteforelesninger](gjesteforelesninger.md)) |
 
 De to metodene emnet lærer bort, er **risikovurdering** og **grafteori**. Et poeng som går igjen: kvalitet (sikkerhet, pålitelighet, ytelse) må alltid veies mot kostnad (investering og drift, CAPEX/OPEX) og miljø (energibruk), og avtaler som brukervilkår, SLA-er og personvernerklæringer er der dette blir skrevet ned.
@@ -235,7 +235,7 @@ Sentralitet måler hvor viktig en node er for strukturen:
 
     A er mest sentral etter alle tre målene. Faller A ut, mister B og C kontakten med resten. A er altså et *single point of failure*.
 
-En node med høy sentralitet er ofte et **single point of failure** eller en flaskehals, og samtidig et attraktivt mål for en angriper. Et kjent eksempel på avstand i en graf er **Bacon-tallet**: hvor mange filmer du er unna skuespilleren Kevin Bacon. Grafteorien kommer tilbake i [Formler og tall](formler.md#grafer) og i øving 3.
+En node med høy sentralitet er ofte et **single point of failure** eller en flaskehals, og samtidig et attraktivt mål for en angriper. Et kjent eksempel på avstand i en graf er **Bacon-tallet**: hvor mange filmer du er unna skuespilleren Kevin Bacon. Grafteorien kommer tilbake i [Del VI](del-6-grafteori.md), der nærhet også regnes som et normalisert tall, \((n-1)/\sum d\).
 
 ## Inn i «den magiske boksen»
 

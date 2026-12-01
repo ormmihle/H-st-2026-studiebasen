@@ -12,14 +12,14 @@
 | Verdier og risikovurdering | Oppg. 1–2 | Oppg. 2, 7a | [Del V](del-5-risikostyring.md) |
 | CIA og sikkerhetsattributter | Oppg. 3–5, 10 | Oppg. 3c | [Del II](del-2-taksonomi.md#sikkerhetsattributter) |
 | Safety mot security | Oppg. 3, 17 | | [Del II](del-2-taksonomi.md#safety) |
-| Trusler mot et system | Oppg. 8–9 | Oppg. 3 (man-in-the-middle) | [Del III](del-3-trusler.md), [Del IV](del-4-trusler-og-trender.md) |
-| Symmetrisk og asymmetrisk kryptografi | Oppg. 10–16 | Oppg. 6 | *Ikke i opplastet materiale* |
-| Fault–error–failure, feiltoleranse | Oppg. 20 | Oppg. 4 (TCP) | [Del III](del-3-trusler.md#palitelighetsblikket-fault-error-failure) |
+| Trusler mot et system | Oppg. 8–9 | Oppg. 3 (man-in-the-middle) | [Del III](del-3-trusler.md), [Telenor](gjesteforelesninger.md#telenor-cyberdefence-trusler-og-trender-innen-it-sikkerhet-0809) |
+| Symmetrisk og asymmetrisk kryptografi | Oppg. 10–16 | Oppg. 6 | [Del IV](del-4-mottiltak.md#del-b-sikkerhetsmekanismer) |
+| Fault–error–failure, feiltoleranse | Oppg. 20 | Oppg. 4 (TCP) | [Del III](del-3-trusler.md#palitelighetsblikket-fault-error-failure), [Del IV](del-4-mottiltak.md#de-fire-midlene) |
 | Pålitelighetsattributter | Oppg. 21 | Oppg. 8–9 | [Del II](del-2-taksonomi.md#dependability) |
 | Asymptotisk og momentan tilgjengelighet | | Oppg. 10 | [Del II](del-2-taksonomi.md#tre-mater-a-male-tilgjengelighet) |
-| Tilgjengelighet i serie og parallell | Oppg. 22 | Oppg. 14 | [Formler](formler.md) |
+| Tilgjengelighet i serie og parallell | Oppg. 22 | Oppg. 14 | [Del IV](del-4-mottiltak.md#hvor-mye-redundans-trengs-palitelighetsblokkdiagram), [Formler](formler.md) |
 | Nedetid fra prosent | | Oppg. 7c | [Formler](formler.md#nedetid) |
-| Grafer og sentralitet | | Oppg. 11–13 | [Del I](del-1-komplekse-systemer.md#sentralitet) |
+| Grafer og sentralitet | | Oppg. 11–13 | [Del VI](del-6-grafteori.md) |
 | Tjenesteutsetting og SLA | | Oppg. 7 | [Del V](del-5-risikostyring.md#tjenesteutsetting-sla-og-avtaler) |
 | Gode krav | | Oppg. 1b, 5 | [Del II](del-2-taksonomi.md#funksjonelle-og-ikke-funksjonelle-krav) |
 | Nkom og EkomROS | | Oppg. 14c | [Del III](del-3-trusler.md#uonskede-hendelser-i-ekom) |

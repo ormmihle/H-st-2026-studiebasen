@@ -77,7 +77,10 @@ A = 1 - (1 - 0{,}9791)^2 \approx 0{,}9996
 |---|---|
 | Grad til node \(v\) | Antall kanter ut fra \(v\) |
 | Gjennomsnittlig grad | \( \bar{k} = \dfrac{2|E|}{|V|} \) |
-| Closeness | Summen av korteste avstand til alle andre noder. Lav sum = sentral. Noen ganger gitt som \( 1 / \sum d(v,u) \). |
-| Betweenness | Andelen av alle korteste stier mellom andre par som går gjennom \(v\) |
+| Closeness | \( C_C(v) = \dfrac{n-1}{\sum_{u \neq v} d(v,u)} \). Kort total avstand gir høy verdi (maks 1) |
+| Betweenness | \( C_B(v) = \sum_{s<t,\ s,t \neq v} n^v_{s,t} / n_{s,t} \): summen av andelene korteste stier mellom andre par som går gjennom \(v\) |
+| A2TR (robusthet) | \( \sum k(k-1) / N(N-1) \) over alle sammenhengende komponenter: andelen nodepar som fortsatt henger sammen |
 
 **Skalafritt nettverk:** noen få noder har svært høy grad, de fleste har lav (gradfordelingen følger en potenslov). Slike nett tåler tilfeldige feil godt, men er sårbare for målrettede angrep mot knutepunktene.
+
+Regneeksempler og eksamensoppgaver: [Del VI](del-6-grafteori.md). Flere eksempler på tilgjengelighet i serie og parallell: [Del IV](del-4-mottiltak.md#regneeksempel-hvilket-nett-velger-vi).

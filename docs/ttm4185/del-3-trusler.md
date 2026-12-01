@@ -157,7 +157,7 @@ En **failure i ett system er en fault for systemet som bruker tjenesten**. Slik 
       D --> E["Meldingen leveres ikke<br/>(failure for brukeren)"]
     ```
 
-Fordi feil forplanter seg gjennom et **system av systemer**, må tiltakene settes inn «overalt», ikke bare ytterst mot brukeren. Tilfeldige feil henger vanligvis sammen med maskinvare, og siden alle fysiske komponenter kan feile, vil enhver IKT-infrastruktur oppleve tilfeldige feil. Feil oppdages vanligvis av kontrollprogramvare, og systemer kan ofte bygges slik at de tolererer eller retter errors. Mer om dette i [del V](del-5-risikostyring.md).
+Fordi feil forplanter seg gjennom et **system av systemer**, må tiltakene settes inn «overalt», ikke bare ytterst mot brukeren. Tilfeldige feil henger vanligvis sammen med maskinvare, og siden alle fysiske komponenter kan feile, vil enhver IKT-infrastruktur oppleve tilfeldige feil. Feil oppdages vanligvis av kontrollprogramvare, og systemer kan ofte bygges slik at de tolererer eller retter errors. Mer om dette i [del IV](del-4-mottiltak.md).
 
 ## Sikkerhetsblikket: threat → vulnerability → incident
 
@@ -239,7 +239,7 @@ Systemsvikt kan **åpne for andre typer trusler**. Når sikkerhetsmekanismene ma
 
 Tilsiktede trusler er forårsaket av **mennesker med vond hensikt**. Eksempler: skadevare, mann-i-midten, avlytting, rootkits, injeksjonsangrep, buffer overflow, passordangrep, tjenestenekt (DoS og DDoS), sosial manipulering (phishing), tyveri, spionasje, utpressing, sabotasje, hærverk og terror.
 
-Angrep kan deles på to måter (fra [gjesteforelesningen til Telenor Cyberdefence](del-4-trusler-og-trender.md)):
+Angrep kan deles på to måter (fra [gjesteforelesningen til Telenor Cyberdefence](gjesteforelesninger.md#telenor-cyberdefence-trusler-og-trender-innen-it-sikkerhet-0809)):
 
 | | **Teknisk** | **Sosial manipulering** |
 |---|---|---|
@@ -325,7 +325,7 @@ NOU-en deler truslene mot ekomnettet langs to akser:
 
 Trusselaktører utnytter gjerne verktøy som opprinnelig ble laget for å beskytte personvernet: **anonymiseringstjenester** (Tor), **kryptering** og **virtuell valuta** (bitcoin). Teknikkene skjuler hvem som kommuniserer og hva som blir sagt, og gjør det vanskelig å spore pengestrømmer. Europol har uttrykt bekymring for utviklingen.
 
-Hvem trusselaktørene er (innsidere, «thrill seekers», hacktivister, cyberkriminelle og statlige aktører), og hvordan sårbarheter kjøpes og selges, står i [del IV](del-4-trusler-og-trender.md).
+Hvem trusselaktørene er (innsidere, «thrill seekers», hacktivister, cyberkriminelle og statlige aktører), og hvordan sårbarheter kjøpes og selges, står i [gjesteforelesningen til Telenor Cyberdefence](gjesteforelesninger.md#telenor-cyberdefence-trusler-og-trender-innen-it-sikkerhet-0809).
 
 ## Sårbarheter
 
@@ -367,7 +367,7 @@ Og i **nettet**: ingen kontroll over hvor dataene rutes, ingen kryptering, akses
 - **OWASP Top 10:** de ti mest kritiske sikkerhetsrisikoene for webapplikasjoner. Egentlig et dokument for å øke bevisstheten, men brukt som de facto bransjestandard siden 2003. Eksempler: **injeksjon** (SQL, NoSQL, OS-kommandoer: upålitelige data sendes til en tolk som del av en kommando) og **feil i autentisering** (passord, nøkler eller sesjonsnøkler kan kompromitteres, slik at angriperen kan utgi seg for å være andre brukere).
 - **MITRE CWE Top 25:** de farligste programvaresvakhetene.
 - **NIST National Vulnerability Database (NVD).**
-- **CVE** (Common Vulnerabilities and Exposures) gir hver kjente sårbarhet et nummer, for eksempel CVE-2017-0144 (EternalBlue), og **CVSS** gir den en teknisk alvorlighetsgrad fra 0 til 10. Teknisk alvorlighet er ikke det samme som risiko, som også avhenger av verdien til systemet og sannsynligheten for utnyttelse. Mer i [del IV](del-4-trusler-og-trender.md).
+- **CVE** (Common Vulnerabilities and Exposures) gir hver kjente sårbarhet et nummer, for eksempel CVE-2017-0144 (EternalBlue), og **CVSS** gir den en teknisk alvorlighetsgrad fra 0 til 10. Teknisk alvorlighet er ikke det samme som risiko, som også avhenger av verdien til systemet og sannsynligheten for utnyttelse. Mer i [gjesteforelesningen til Telenor Cyberdefence](gjesteforelesninger.md#telenor-cyberdefence-trusler-og-trender-innen-it-sikkerhet-0809).
 
 ### Mennesket som svakeste ledd
 
